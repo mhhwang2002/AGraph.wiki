@@ -1,0 +1,1 @@
+A vertex is an object can be a start or an end of edge. An edge is an object connecting two entities. An entity of a graph is an object which is either of a vertex or an edge. 
