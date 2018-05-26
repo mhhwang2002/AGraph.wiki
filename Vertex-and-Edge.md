@@ -1,1 +1,1 @@
-A vertex is an object can be a start or an end of edge. An edge is an object connecting two entities. An entity of a graph is an object which is either of a vertex or an edge. 
+A _vertex_ is an object can be a start called a _source_ or an end, called a _destination_, of edge. An _edge_ is an object connecting two entities. An _entity_ of a graph is an object which is either of a vertex or an edge. Each entity has an unique _id_". 
